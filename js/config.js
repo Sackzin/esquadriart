@@ -9,8 +9,8 @@ window.ESQ_CONFIG = {
   anosExperiencia: 'Mais de 30 anos',        // usado no hero, textos e SEO
 
   /* --- Contato --- */
-  telefone: '(48) 99841-2454',
-  whatsapp: '5548998412454',                 // número só com dígitos: 55 + DDD + número
+  telefone: '(48) 9935-5414',
+  whatsapp: '5548999355414',                 // número só com dígitos: 55 + DDD + número
   whatsappMensagem: 'Olá! Vim pelo site da Esquadriart e gostaria de um orçamento.',
 
   /* --- Endereço --- */
