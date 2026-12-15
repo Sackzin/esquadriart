@@ -16,7 +16,7 @@
      --------------------------------------------------------- */
   function waUrl(msg) {
     var texto = msg || CFG.whatsappMensagem || 'Olá! Vim pelo site da Esquadriart e gostaria de um orçamento.';
-    return 'https://wa.me/' + (CFG.whatsapp || '5548999355414') + '?text=' + encodeURIComponent(texto);
+    return 'https://wa.me/' + (CFG.whatsapp || '554899443654') + '?text=' + encodeURIComponent(texto);
   }
 
   function applyConfig() {
@@ -720,7 +720,7 @@
 
       note.textContent = 'Abrindo o WhatsApp...';
       window.open(waUrl(texto), '_blank', 'noopener');
-      setTimeout(function () { note.textContent = 'Se o WhatsApp não abriu, chame no (48) 9935-5414.'; }, 2500);
+      setTimeout(function () { note.textContent = 'Se o WhatsApp não abriu, chame no (48) 9944-3654.'; }, 2500);
     });
   }
 
